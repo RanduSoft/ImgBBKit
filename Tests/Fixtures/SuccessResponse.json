@@ -1,0 +1,31 @@
+{
+    "data": {
+        "id": "abc123",
+        "title": "test-image",
+        "url_viewer": "https://ibb.co/abc123",
+        "url": "https://i.ibb.co/abc123/test-image.png",
+        "display_url": "https://i.ibb.co/abc123/test-image.png",
+        "width": "800",
+        "height": "600",
+        "size": "102400",
+        "time": "1700000000",
+        "expiration": "0",
+        "image": {
+            "filename": "test-image.png",
+            "name": "test-image",
+            "mime": "image/png",
+            "extension": "png",
+            "url": "https://i.ibb.co/abc123/test-image.png"
+        },
+        "thumb": {
+            "filename": "test-image-thumb.png",
+            "name": "test-image-thumb",
+            "mime": "image/png",
+            "extension": "png",
+            "url": "https://i.ibb.co/abc123/test-image-thumb.png"
+        },
+        "delete_url": "https://ibb.co/abc123/delete/xyz789"
+    },
+    "success": true,
+    "status": 200
+}
